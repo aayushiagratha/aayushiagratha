@@ -1,6 +1,6 @@
 # Aayushi Agratha
 
-### AI Solutions · AI Agents · Product & GTM Strategy
+### Product & GTM Strategy · AI Solutions · AI Agents 
 
 I build AI solutions for real business problems — combining AI agents, workflow automation, and product/GTM strategy.
 
